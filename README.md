@@ -24,7 +24,7 @@ pip install arcade
 
 ## الكلمات اللي بتضيفها
 
-**4188 عنصراً عربياً** (الدوال: 2621، الثوابت: 1567).
+**4184 عنصراً عربياً** (الدوال: 2619، الثوابت: 1565).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -256,7 +256,6 @@ pip install arcade
 | `اركيد_تيكستور_اتلاس_أساس_تيكستور_اتلاس_أساس_يملك_تيكستور` | `arcade.texture_atlas.base.TextureAtlasBase.has_texture` | دالة |
 | `اركيد_تيكستور_اتلاس_أساس_تيكستور_اتلاس_أساس_يملك_فريد_تيكستور` | `arcade.texture_atlas.base.TextureAtlasBase.has_unique_texture` | دالة |
 | `اركيد_تيكستور_اتلاس_أساس_تيكستور_اتلاس_أساس_يملك_يماج` | `arcade.texture_atlas.base.TextureAtlasBase.has_image` | دالة |
-| `اركيد_تيكستور_اتلاس_اتلاس_اري_تيكستور_اري_اتلاس` | `arcade.texture_atlas.atlas_array.TextureArrayAtlas` | دالة |
 | `اركيد_تيكستور_اتلاس_اتلاس_افتراضي_افتراضي_تيكستور_اتلاس` | `arcade.texture_atlas.atlas_default.DefaultTextureAtlas` | دالة |
 | `اركيد_تيكستور_اتلاس_اتلاس_افتراضي_افتراضي_تيكستور_اتلاس_أضف` | `arcade.texture_atlas.atlas_default.DefaultTextureAtlas.add` | دالة |
 | `اركيد_تيكستور_اتلاس_اتلاس_افتراضي_افتراضي_تيكستور_اتلاس_إلى_يماج` | `arcade.texture_atlas.atlas_default.DefaultTextureAtlas.to_image` | دالة |
@@ -277,7 +276,6 @@ pip install arcade
 | `اركيد_تيكستور_اتلاس_اتلاس_افتراضي_افتراضي_تيكستور_اتلاس_يملك_تيكستور` | `arcade.texture_atlas.atlas_default.DefaultTextureAtlas.has_texture` | دالة |
 | `اركيد_تيكستور_اتلاس_اتلاس_افتراضي_افتراضي_تيكستور_اتلاس_يملك_فريد_تيكستور` | `arcade.texture_atlas.atlas_default.DefaultTextureAtlas.has_unique_texture` | دالة |
 | `اركيد_تيكستور_اتلاس_اتلاس_افتراضي_افتراضي_تيكستور_اتلاس_يملك_يماج` | `arcade.texture_atlas.atlas_default.DefaultTextureAtlas.has_image` | دالة |
-| `اركيد_تيكستور_اتلاس_اتلاس_بيندليس_بيندليس_تيكستور_اتلاس` | `arcade.texture_atlas.atlas_bindless.BindlessTextureAtlas` | دالة |
 | `اركيد_تيكستور_اتلاس_ريجيون_اتلاس_ريجيون` | `arcade.texture_atlas.region.AtlasRegion` | دالة |
 | `اركيد_تيكستور_اتلاس_ريجيون_اتلاس_ريجيون_فيريفي_يماج_حجم` | `arcade.texture_atlas.region.AtlasRegion.verify_image_size` | دالة |
 | `اركيد_تيكستور_اتلاس_ريف_كاونتيرس_فريد_تيكستور_ريف_كاونتير` | `arcade.texture_atlas.ref_counters.UniqueTextureRefCounter` | دالة |
@@ -2677,11 +2675,9 @@ pip install arcade
 | `اركيد_تيكستور_اتلاس_أساس_TYPE_تشيكينج` | `arcade.texture_atlas.base.TYPE_CHECKING` | ثابت |
 | `اركيد_تيكستور_اتلاس_أساس_UV_تيكستور_WIDTH` | `arcade.texture_atlas.base.UV_TEXTURE_WIDTH` | ثابت |
 | `اركيد_تيكستور_اتلاس_أساس_ريسيز_STEP` | `arcade.texture_atlas.base.RESIZE_STEP` | ثابت |
-| `اركيد_تيكستور_اتلاس_اتلاس_اري_TYPE_تشيكينج` | `arcade.texture_atlas.atlas_array.TYPE_CHECKING` | ثابت |
 | `اركيد_تيكستور_اتلاس_اتلاس_افتراضي_TYPE_تشيكينج` | `arcade.texture_atlas.atlas_default.TYPE_CHECKING` | ثابت |
 | `اركيد_تيكستور_اتلاس_اتلاس_افتراضي_UV_تيكستور_WIDTH` | `arcade.texture_atlas.atlas_default.UV_TEXTURE_WIDTH` | ثابت |
 | `اركيد_تيكستور_اتلاس_اتلاس_افتراضي_ريسيز_STEP` | `arcade.texture_atlas.atlas_default.RESIZE_STEP` | ثابت |
-| `اركيد_تيكستور_اتلاس_اتلاس_بيندليس_TYPE_تشيكينج` | `arcade.texture_atlas.atlas_bindless.TYPE_CHECKING` | ثابت |
 | `اركيد_تيكستور_اتلاس_ريجيون_TYPE_تشيكينج` | `arcade.texture_atlas.region.TYPE_CHECKING` | ثابت |
 | `اركيد_تيكستور_اتلاس_ريف_كاونتيرس_TYPE_تشيكينج` | `arcade.texture_atlas.ref_counters.TYPE_CHECKING` | ثابت |
 | `اركيد_تيكستور_اتلاس_وف_بيانات_TYPE_تشيكينج` | `arcade.texture_atlas.uv_data.TYPE_CHECKING` | ثابت |
